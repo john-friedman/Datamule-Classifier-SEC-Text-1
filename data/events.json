@@ -1,0 +1,647 @@
+[
+  {
+    "category": "capital and financing",
+    "label": "acquisition consideration shares",
+    "prompt": "Use when: The company issues shares as consideration for a merger or acquisition. Exclude shares merely contemplated in an agreement."
+  },
+  {
+    "category": "capital and financing",
+    "label": "covenant violation",
+    "prompt": "Use when: The company breaches or explicitly anticipates breaching a financial covenant, or obtains a waiver to cure it. Exclude generic covenant risk."
+  },
+  {
+    "category": "capital and financing",
+    "label": "credit facility",
+    "prompt": "Use when: The company enters or materially amends a loan or revolving credit facility. Exclude borrowing under unchanged terms."
+  },
+  {
+    "category": "capital and financing",
+    "label": "credit facility draw",
+    "prompt": "Use when: The company actually borrows under an existing credit facility or term loan. Exclude unused borrowing capacity."
+  },
+  {
+    "category": "capital and financing",
+    "label": "credit rating change",
+    "prompt": "Use when: A rating agency changes the company's credit rating, outlook, or watch status. Exclude unchanged ratings."
+  },
+  {
+    "category": "capital and financing",
+    "label": "debt acceleration",
+    "prompt": "Use when: A contractual event actually accelerates debt or triggers changed debt terms or interest rates. Exclude hypothetical triggers and rating-specific triggers."
+  },
+  {
+    "category": "capital and financing",
+    "label": "debt issuance",
+    "prompt": "Use when: The company issues bonds, notes, or debentures. Exclude bank facility agreements and draws."
+  },
+  {
+    "category": "capital and financing",
+    "label": "debt retirement",
+    "prompt": "Use when: The company repays, redeems, or repurchases outstanding debt securities. Use tender offer for announcement of an offer, not completed retirement."
+  },
+  {
+    "category": "capital and financing",
+    "label": "dividend declaration",
+    "prompt": "Use when: The company declares a specific cash dividend or distribution. Exclude payments of previously declared dividends and policy-only changes."
+  },
+  {
+    "category": "capital and financing",
+    "label": "dividend policy change",
+    "prompt": "Use when: The company materially changes, suspends, or resumes its dividend policy or payout level. Exclude unchanged routine declarations."
+  },
+  {
+    "category": "capital and financing",
+    "label": "equity compensation grant",
+    "prompt": "Use when: The company makes a specific material equity compensation grant to employees, directors, or consultants, registered or unregistered. Exclude routine historical award balances."
+  },
+  {
+    "category": "capital and financing",
+    "label": "guarantee or letter of credit",
+    "prompt": "Use when: The company issues or releases a material guarantee, letter of credit, or keepwell commitment."
+  },
+  {
+    "category": "capital and financing",
+    "label": "liquidity shortfall",
+    "prompt": "Use when: The company discloses an actual or specifically projected material inability to meet near-term funding needs. Exclude generic liquidity risks and missed payments alone."
+  },
+  {
+    "category": "capital and financing",
+    "label": "off balance sheet arrangement",
+    "prompt": "Use when: The company enters or materially changes an off-balance-sheet arrangement creating real financial exposure. Exclude generic accounting policy descriptions."
+  },
+  {
+    "category": "capital and financing",
+    "label": "payment default",
+    "prompt": "Use when: The company fails to make a required principal or interest payment when due. Exclude anticipated default."
+  },
+  {
+    "category": "capital and financing",
+    "label": "pipe transaction",
+    "prompt": "Use when: The public company agrees to or completes a private investment in public equity (PIPE), with or without a discount."
+  },
+  {
+    "category": "capital and financing",
+    "label": "private placement",
+    "prompt": "Use when: The company agrees to or completes a private equity placement. Use pipe transaction when explicitly a PIPE."
+  },
+  {
+    "category": "capital and financing",
+    "label": "public offering",
+    "prompt": "Use when: The company announces or conducts a specific public equity offering, including a registered direct offering. Exclude shelf registration alone and routine historical mentions."
+  },
+  {
+    "category": "capital and financing",
+    "label": "rating downgrade trigger",
+    "prompt": "Use when: A credit rating downgrade actually triggers contractual consequences such as collateral, higher rates, or acceleration. Exclude hypothetical consequences."
+  },
+  {
+    "category": "capital and financing",
+    "label": "rights offering",
+    "prompt": "Use when: The company announces or conducts a rights offering to existing shareholders. Exclude poison pills."
+  },
+  {
+    "category": "capital and financing",
+    "label": "share repurchase program",
+    "prompt": "Use when: The company authorizes, expands, suspends, or materially updates a share repurchase program. Exclude routine purchases under an unchanged program."
+  },
+  {
+    "category": "capital and financing",
+    "label": "stock split",
+    "prompt": "Use when: The company approves or implements a forward or reverse stock split. Exclude proposals without approval."
+  },
+  {
+    "category": "capital and financing",
+    "label": "tender offer",
+    "prompt": "Use when: The company launches or announces a specific tender offer for outstanding equity or debt securities. Exclude completed debt retirement alone."
+  },
+  {
+    "category": "capital and financing",
+    "label": "underwriting agreement",
+    "prompt": "Use when: The company enters a material underwriting or placement agent agreement for a securities offering. Exclude generic descriptions of underwriting."
+  },
+  {
+    "category": "capital and financing",
+    "label": "warrant or conversion",
+    "prompt": "Use when: Securities are actually issued through warrant or option exercise or convertible security conversion. Exclude grants and hypothetical conversions."
+  },
+  {
+    "category": "financial results",
+    "label": "accounting error correction",
+    "prompt": "Use when: The company corrects a material accounting error without requiring a full restatement. Exclude routine estimate changes."
+  },
+  {
+    "category": "financial results",
+    "label": "accounting policy change",
+    "prompt": "Use when: The company adopts a material change in accounting principle or method affecting reported results. Exclude routine policy descriptions and error corrections."
+  },
+  {
+    "category": "financial results",
+    "label": "annual earnings",
+    "prompt": "Use when: The company reports actual full-year financial results. Exclude forecasts and standalone preliminary results."
+  },
+  {
+    "category": "financial results",
+    "label": "asset impairment",
+    "prompt": "Use when: The company recognizes or announces a definite impairment of non-goodwill operating or intangible assets. Exclude investment impairments."
+  },
+  {
+    "category": "financial results",
+    "label": "audit opinion withdrawal",
+    "prompt": "Use when: An auditor withdraws a previously issued audit opinion. Exclude auditor resignation alone."
+  },
+  {
+    "category": "financial results",
+    "label": "financial restatement",
+    "prompt": "Use when: The company determines that prior financial statements require restatement or should no longer be relied upon due to error."
+  },
+  {
+    "category": "financial results",
+    "label": "goodwill impairment",
+    "prompt": "Use when: The company recognizes or announces a definite goodwill impairment. Exclude hypothetical impairment risks."
+  },
+  {
+    "category": "financial results",
+    "label": "guidance issuance or update",
+    "prompt": "Use when: The company issues, raises, lowers, or reaffirms a specific financial forecast. Exclude historical results and withdrawal without replacement."
+  },
+  {
+    "category": "financial results",
+    "label": "guidance withdrawal",
+    "prompt": "Use when: The company explicitly withdraws or suspends existing financial guidance without replacing it."
+  },
+  {
+    "category": "financial results",
+    "label": "internal control remediation",
+    "prompt": "Use when: The company confirms a previously disclosed material weakness has been remediated. Exclude plans or ongoing remediation."
+  },
+  {
+    "category": "financial results",
+    "label": "internal control weakness",
+    "prompt": "Use when: The company identifies or newly discloses a material weakness in internal control over financial reporting. Exclude generic control risks and routine unchanged status."
+  },
+  {
+    "category": "financial results",
+    "label": "investment impairment",
+    "prompt": "Use when: The company recognizes an impairment or credit-related write-down of an investment or security. Exclude routine fair value fluctuations."
+  },
+  {
+    "category": "financial results",
+    "label": "material charge or gain",
+    "prompt": "Use when: The company reports a material unusual or nonrecurring charge or gain. Exclude ordinary expenses and charges already fully described by a more specific impairment label."
+  },
+  {
+    "category": "financial results",
+    "label": "nav per share",
+    "prompt": "Use when: A fund, BDC, or REIT reports a new net asset value per share. Exclude ordinary book value per share."
+  },
+  {
+    "category": "financial results",
+    "label": "preliminary results",
+    "prompt": "Use when: The company announces explicitly preliminary financial results before final reporting. Do not use merely because quarterly statements are unaudited."
+  },
+  {
+    "category": "financial results",
+    "label": "quarterly earnings",
+    "prompt": "Use when: The company reports actual quarterly financial results. Exclude forecasts and standalone preliminary results."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "bylaw amendment",
+    "prompt": "Use when: The company adopts a change to its bylaws. Exclude proposed amendments not yet adopted."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "ceo appointment",
+    "prompt": "Use when: The company appoints or elects a new CEO. Include interim CEOs; exclude existing CEO biographies."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "ceo departure",
+    "prompt": "Use when: The CEO resigns, retires, dies, is removed, or announces a definite departure. Exclude other executives."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "cfo appointment",
+    "prompt": "Use when: The company appoints a new CFO, including an interim CFO. Exclude other finance staff."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "cfo departure",
+    "prompt": "Use when: The CFO resigns, retires, dies, is removed, or announces a definite departure."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "charter amendment",
+    "prompt": "Use when: The company adopts an amendment to its charter or articles of incorporation. Use preferred stock modification for changes solely to preferred share terms."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "code of ethics change",
+    "prompt": "Use when: The company changes its code of ethics or grants an ethics waiver to a covered officer."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "control acquisition",
+    "prompt": "Use when: A person or entity obtains actual controlling power over the issuer. Exclude minority stake purchases without control."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "control disposition",
+    "prompt": "Use when: A controlling owner loses or transfers actual control of the issuer. Exclude ordinary minority stake sales."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "director appointment",
+    "prompt": "Use when: A director is newly elected or appointed to the board. Exclude nominations and routine reelections."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "director departure",
+    "prompt": "Use when: A director resigns, is removed, retires, or declines reelection. Include disclosed disagreements."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "executive compensation change",
+    "prompt": "Use when: The company materially changes executive or director pay, employment terms, severance, or equity awards. Exclude routine historical pay tables."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "executive officer appointment",
+    "prompt": "Use when: A named executive other than the CEO or CFO is appointed to an executive office."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "executive officer departure",
+    "prompt": "Use when: A named executive other than the CEO or CFO leaves an executive office."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "fiscal year change",
+    "prompt": "Use when: The company changes its fiscal year end. Exclude routine reporting dates."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "going private transaction",
+    "prompt": "Use when: A specific transaction to take the issuer private is announced or completed. Exclude exchange delisting alone."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "preferred stock modification",
+    "prompt": "Use when: The company materially changes conversion, dividend, redemption, or voting terms of preferred shares."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "related party transaction",
+    "prompt": "Use when: The company enters or materially changes a significant transaction with a director, executive, controlling shareholder, or other related party. Exclude routine compensation and unchanged historical arrangements."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "reverse merger",
+    "prompt": "Use when: A private operating business combines with a public shell through a reverse merger. Include associated shell status changes, not unrelated shell disclosures."
+  },
+  {
+    "category": "leadership and governance",
+    "label": "shareholder rights plan",
+    "prompt": "Use when: The company adopts, changes, or ends a poison pill or similar shareholder rights plan."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "business line exit",
+    "prompt": "Use when: The company decides to exit or discontinue a business line, product category, or market. Exclude routine product updates."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "clinical trial results",
+    "prompt": "Use when: The company reports new clinical trial efficacy or safety results. Exclude trial initiation or enrollment without results."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "customer or supplier loss",
+    "prompt": "Use when: The company loses or receives definite notice of loss of a material customer or supplier relationship. Exclude hypothetical concentration risks."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "esg sustainability commitment",
+    "prompt": "Use when: The company announces a material new ESG initiative or sustainability commitment. Exclude routine progress summaries and generic policies."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "facility closure",
+    "prompt": "Use when: The company announces or carries out a specific facility closure, consolidation, or relocation. Exclude general restructuring without facility action."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "lease agreement",
+    "prompt": "Use when: The company enters or materially changes a significant property, equipment, or facility lease, including sale-leaseback. Exclude routine lease balances."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "material capital expenditure commitment",
+    "prompt": "Use when: The company approves or enters a specific material capital investment commitment, such as a new plant or major expansion. Exclude routine historical capital expenditure totals."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "partnership or collaboration",
+    "prompt": "Use when: The company enters a material commercial partnership or collaboration. Exclude jointly governed ventures and ordinary customer contracts."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "patent milestone",
+    "prompt": "Use when: The company receives a patent grant or reaches a specific significant intellectual property milestone. Exclude patent portfolio summaries."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "product or service launch",
+    "prompt": "Use when: The company launches or announces a definite launch of a significant product, service, or technology. Exclude research plans and routine upgrades."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "product recall",
+    "prompt": "Use when: The company initiates or is ordered to conduct a material product recall. Exclude hypothetical recall risks and routine quality checks."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "regulatory decision",
+    "prompt": "Use when: A regulator issues a specific product or operational approval, rejection, complete response letter, or information request. Exclude investigations and enforcement actions."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "restructuring plan",
+    "prompt": "Use when: The company adopts or materially updates a restructuring or cost reduction plan. Exclude routine efficiency efforts."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "settlement agreement",
+    "prompt": "Use when: The company reaches a settlement resolving material litigation, regulatory proceedings, or a dispute. Use this instead of material litigation for the settlement itself."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "significant contract award",
+    "prompt": "Use when: The company wins a specific material commercial contract affecting future revenue. Use supply or distribution agreement for long-term supply or distribution commitments."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "strategic initiative",
+    "prompt": "Use when: The company announces a concrete material strategic plan, transformation, or market entry or exit. Exclude vague aspirations and more specific standalone events."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "supply or distribution agreement",
+    "prompt": "Use when: The company enters a material long-term supply, purchasing, or distribution agreement. Exclude ordinary purchase orders."
+  },
+  {
+    "category": "operations and strategy",
+    "label": "workforce reduction",
+    "prompt": "Use when: The company announces or carries out a significant workforce reduction or separation program. Exclude routine employee turnover."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "abs distribution failure",
+    "prompt": "Use when: An asset-backed security fails to make a required distribution. Exclude ordinary corporate debt defaults."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "abs structural change",
+    "prompt": "Use when: An asset-backed security structure materially changes, including servicer, trustee, credit enhancement, or trust terms."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "auditor disagreement",
+    "prompt": "Use when: The company discloses a specific disagreement with its auditor about accounting, disclosure, or audit scope. Exclude generic audit risks."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "auditor dismissal",
+    "prompt": "Use when: The company dismisses its independent auditor. Exclude voluntary resignation."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "auditor resignation",
+    "prompt": "Use when: The independent auditor resigns. Exclude dismissal and routine audit completion."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "delisting determination",
+    "prompt": "Use when: An exchange determines that the company's securities will be delisted. Exclude deficiency notices without a delisting determination."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "financial reporting delay",
+    "prompt": "Use when: The company explicitly announces that a required financial report will be filed late or has missed its deadline. Exclude routine filing schedules."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "listing compliance regained",
+    "prompt": "Use when: The exchange confirms the company has regained listing compliance after a deficiency."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "listing deficiency notice",
+    "prompt": "Use when: The company receives an exchange notice of failure to meet listing requirements. Exclude actual delisting determinations."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "listing transfer",
+    "prompt": "Use when: The company obtains initial exchange listing approval or transfers to a different exchange or market tier. Exclude ticker changes alone."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "new auditor engagement",
+    "prompt": "Use when: The company engages a new independent auditor. Exclude routine reappointment of the existing auditor."
+  },
+  {
+    "category": "regulatory and compliance",
+    "label": "voluntary delisting",
+    "prompt": "Use when: The company voluntarily decides to delist its securities. Exclude exchange-imposed delisting."
+  },
+  {
+    "category": "risk events",
+    "label": "bankruptcy emergence",
+    "prompt": "Use when: A bankruptcy reorganization plan is confirmed or the company emerges from bankruptcy. Exclude proposed plans not confirmed."
+  },
+  {
+    "category": "risk events",
+    "label": "class action filing",
+    "prompt": "Use when: A class action lawsuit is filed against the company. Exclude routine updates to existing class actions."
+  },
+  {
+    "category": "risk events",
+    "label": "cybersecurity incident",
+    "prompt": "Use when: The company experiences or newly discloses an actual material cybersecurity incident. Exclude hypothetical threats and routine security controls."
+  },
+  {
+    "category": "risk events",
+    "label": "going concern",
+    "prompt": "Use when: Auditors or management explicitly identify substantial doubt about the company's ability to continue as a going concern. Exclude generic liquidity risks."
+  },
+  {
+    "category": "risk events",
+    "label": "going concern resolution",
+    "prompt": "Use when: The company or auditor explicitly states that previously disclosed substantial doubt about going concern has been alleviated. Exclude generic liquidity improvements."
+  },
+  {
+    "category": "risk events",
+    "label": "involuntary bankruptcy",
+    "prompt": "Use when: Creditors file an involuntary bankruptcy petition against the company."
+  },
+  {
+    "category": "risk events",
+    "label": "material litigation",
+    "prompt": "Use when: The company discloses a material new lawsuit, litigation development, or judgment. Use class action filing for new class actions and settlement agreement for settlements."
+  },
+  {
+    "category": "risk events",
+    "label": "material risk factor change",
+    "prompt": "Use when: The company identifies a specific new or materially worsened risk exposure compared with prior disclosures. Exclude unchanged boilerplate and actual incidents covered by a specific label."
+  },
+  {
+    "category": "risk events",
+    "label": "mine closure",
+    "prompt": "Use when: A mine is closed or ordered closed due to safety concerns or violations. Exclude ordinary commercial closures."
+  },
+  {
+    "category": "risk events",
+    "label": "mine safety violation",
+    "prompt": "Use when: A mining regulator issues a safety violation, citation, or penalty requiring action. Exclude routine safety statistics without a specific violation."
+  },
+  {
+    "category": "risk events",
+    "label": "natural disaster impact",
+    "prompt": "Use when: An actual natural disaster or catastrophic event materially disrupts the company's operations, assets, or finances. Exclude hypothetical risks."
+  },
+  {
+    "category": "risk events",
+    "label": "receivership appointment",
+    "prompt": "Use when: A receiver, trustee, or conservator is appointed to take control of company assets. Exclude ordinary corporate trustees."
+  },
+  {
+    "category": "risk events",
+    "label": "regulatory investigation",
+    "prompt": "Use when: A regulator starts or materially advances an investigation or enforcement action, including a Wells notice. Exclude routine regulatory reviews and product decisions."
+  },
+  {
+    "category": "risk events",
+    "label": "voluntary bankruptcy",
+    "prompt": "Use when: The company voluntarily files for bankruptcy. Exclude hypothetical bankruptcy risks."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "activist investor campaign",
+    "prompt": "Use when: An activist investor begins or materially advances a campaign, demand, proxy contest, or related settlement. Exclude passive ownership."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "annual meeting results",
+    "prompt": "Use when: The company reports voting results from an annual shareholder meeting. Exclude meeting notices."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "benefit plan blackout",
+    "prompt": "Use when: The company announces a benefit plan blackout period restricting participant trading. Exclude ordinary insider trading windows."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "business update",
+    "prompt": "Use when: The company provides a material business or operational update not better captured by a specific event label. Exclude routine historical narrative."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "capital allocation update",
+    "prompt": "Use when: The company announces a material capital allocation strategy or change in investment priorities. Exclude individual financing or dividend actions alone."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "director nomination",
+    "prompt": "Use when: A shareholder formally nominates a director candidate. Exclude board appointments and ordinary management nominations."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "investor presentation",
+    "prompt": "Use when: The company releases an investor presentation or conference materials. Exclude routine filing exhibits unrelated to investor presentations."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "shareholder meeting notice",
+    "prompt": "Use when: The company announces a specific annual or special shareholder meeting with date or agenda. Exclude meeting results."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "shareholder proposal outcome",
+    "prompt": "Use when: The company reports the outcome of a specific shareholder proposal. Exclude proposals awaiting a vote."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "special meeting results",
+    "prompt": "Use when: The company reports voting results from a special shareholder meeting. Exclude meeting notices."
+  },
+  {
+    "category": "shareholder activity",
+    "label": "trading plan 10b5 1",
+    "prompt": "Use when: An officer, director, or affiliate adopts, materially modifies, or terminates a Rule 10b5-1 trading plan. Exclude actual trades alone."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "acquisition agreement",
+    "prompt": "Use when: The company signs a definitive agreement to acquire a business or division. Exclude talks and completed purchases without a new agreement."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "acquisition completion",
+    "prompt": "Use when: The company closes an acquisition of a business or division. Exclude signing alone."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "asset purchase or sale",
+    "prompt": "Use when: The company completes a material purchase or sale of individual assets outside ordinary business. Exclude whole-business transactions."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "deal breach default",
+    "prompt": "Use when: A material agreement is terminated because of breach or default. Exclude breach allegations without termination."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "deal termination",
+    "prompt": "Use when: A material agreement ends through expiration, mutual agreement, nonrenewal, or contractual termination rights. Use deal breach default for termination caused by breach."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "deal withdrawal",
+    "prompt": "Use when: A pending transaction is abandoned or canceled before closing. Exclude routine expiration of an operating agreement."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "divestiture agreement",
+    "prompt": "Use when: The company signs a definitive agreement to sell a business or division. Exclude individual asset sales and closing alone."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "divestiture completion",
+    "prompt": "Use when: The company closes a sale of a business or division. Exclude signing alone and individual asset sales."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "joint venture agreement",
+    "prompt": "Use when: The company signs an agreement establishing a jointly governed venture or shared business. Use partnership or collaboration for cooperation without a jointly governed venture."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "licensing agreement",
+    "prompt": "Use when: The company signs a material agreement granting or obtaining intellectual property or technology rights. Exclude ordinary product sales."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "merger agreement",
+    "prompt": "Use when: The company signs a definitive merger or business combination agreement. Exclude negotiations and closing alone."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "merger completion",
+    "prompt": "Use when: The company closes a merger or business combination. Exclude signing alone."
+  },
+  {
+    "category": "strategic transactions",
+    "label": "spinoff completion",
+    "prompt": "Use when: The company completes a spin-off, split-off, or separation into an independent entity. Exclude plans alone."
+  }
+]

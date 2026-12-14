@@ -1,0 +1,4 @@
+torch==2.14.1
+transformers==5.27.0
+numpy==2.4.6
+safetensors==0.8.0
