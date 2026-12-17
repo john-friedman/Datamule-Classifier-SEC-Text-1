@@ -19,7 +19,8 @@ This was a weekend learning project for [Datamule](https://datamule.xyz/)'s post
 | BERT Tiny Senpai (4.4M) | 25.96% | 14.53% | 79.29% | 15.52% |
 | BERT Mini Senpai (14.4M) | 74.95% | 71.44% | 87.01% | 65.83% |
 | BERT Small Senpai (28.8M) | 75.85% | 72.70% | 85.94% | 67.89% |
-| ALBERT Base PABEE Senpai| 77.81% | 75.98% | 87.40% | 70.11% |
+| electra-loop-early-exit-sec-pretrain (6.17M) | 75.98% | 74.56% | 82.52% | 70.39% |
+| ALBERT Base PABEE Senpai | 77.81% | 75.98% | 87.40% | 70.11% |
 | ALBERT Base Senpai | 77.92% | 76.17% | 87.01% | 70.55% |
 
 **validate**
@@ -30,8 +31,9 @@ This was a weekend learning project for [Datamule](https://datamule.xyz/)'s post
 | BERT Tiny Senpai (4.4M) | 26.03% | 14.61% | 78.86% | 15.59% |
 | BERT Mini Senpai (14.4M) | 74.39% | 70.74% | 86.66% | 65.16% |
 | BERT Small Senpai (28.8M) | 75.27% | 72.05% | 85.53% | 67.21% |
+| electra-loop-early-exit-sec-pretrain (6.17M) | 75.64% | 74.11% | 82.53% | 69.82% |
 | ALBERT Base Senpai | 77.23% | 75.45% | 86.42% | 69.81% |
-| ALBERT Base PABEE Senpai| 77.46% | 75.54% | 87.37% | 69.56% |
+| ALBERT Base PABEE Senpai | 77.46% | 75.54% | 87.37% | 69.56% |
 
 
 **misc**
@@ -49,6 +51,8 @@ This was a weekend learning project for [Datamule](https://datamule.xyz/)'s post
 We are able to process ~1.7mTok/s on a GeForce RTX 5060 Laptop GPU for BERT Mini Senpai using Int8 quantization. Scores here are from an old setup, and are meaningless except for providing intuition on output quality by quantization.
 
 > Update: ALBERT Base ran at 180k/tok/s, ALBERT Base PABEE Senpai at 300k/tok/s.
+
+> Update 2: electra-loop-early-exit-sec-pretrain ran at 10m/tok/s, and on laptop CPU (i7) at 1m/tok/s.
 
 **Quantization & Sparsity**
 
