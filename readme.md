@@ -19,15 +19,20 @@ This was a weekend learning project for [Datamule](https://datamule.xyz/)'s post
 | BERT Tiny Senpai (4.4M) | 25.96% | 14.53% | 79.29% | 15.52% |
 | BERT Mini Senpai (14.4M) | 74.95% | 71.44% | 87.01% | 65.83% |
 | BERT Small Senpai (28.8M) | 75.85% | 72.70% | 85.94% | 67.89% |
+| ALBERT Base PABEE Senpai| 77.81% | 75.98% | 87.40% | 70.11% |
+| ALBERT Base Senpai | 77.92% | 76.17% | 87.01% | 70.55% |
 
 **validate**
 
 | Model | Micro-F1 | Weighted F1 | Precision | Recall |
 | :--- | ---: | ---: | ---: | ---: |
-| Massive |	-	| - |	72.6% |	- |
+| Massive | - | - | 72.6% | - |
 | BERT Tiny Senpai (4.4M) | 26.03% | 14.61% | 78.86% | 15.59% |
 | BERT Mini Senpai (14.4M) | 74.39% | 70.74% | 86.66% | 65.16% |
 | BERT Small Senpai (28.8M) | 75.27% | 72.05% | 85.53% | 67.21% |
+| ALBERT Base Senpai | 77.23% | 75.45% | 86.42% | 69.81% |
+| ALBERT Base PABEE Senpai| 77.46% | 75.54% | 87.37% | 69.56% |
+
 
 **misc**
 - We used cutoff = 0.5. 
@@ -36,11 +41,14 @@ This was a weekend learning project for [Datamule](https://datamule.xyz/)'s post
 - We experimented with self training, hence Senpai name. Unfortunately, Kohai performed worse.
 - Doubling training data increased Micro F-1 for Mini by 3 pp.
 - Test data was used properly. We trained on train, and validated with validate.
+- We optimized for Weighted F1
 
 
 ## Inference Optimization
 
 We are able to process ~1.7mTok/s on a GeForce RTX 5060 Laptop GPU for BERT Mini Senpai using Int8 quantization. Scores here are from an old setup, and are meaningless except for providing intuition on output quality by quantization.
+
+> Update: ALBERT Base ran at 180k/tok/s, ALBERT Base PABEE Senpai at 300k/tok/s.
 
 **Quantization & Sparsity**
 
@@ -80,6 +88,7 @@ We labelled 129 events over 50 8-K filings (includes attachments). Sol 6.1 High 
 See events.json. 
 
 **Training data**
+
 We used Perplexity Decider v1.3 to label every 2023 8-K Filing, including attachments. This cost ~$120 and is stored as labelled_filings_small.parquet, which rounds score to two digit decimals, then multiplys by 100 to allow for int8 storage.
 
 We use a 60/20/20 train, validate, split:
